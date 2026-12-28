@@ -1,0 +1,1 @@
+import{o as i,a5 as s,r as t}from"./vendor-core-mfSYZWWH.js";function r(e=768){const n=t(typeof window<"u"?window.innerWidth<=e:!1),o=()=>{n.value=window.innerWidth<=e};return i(()=>window.addEventListener("resize",o)),s(()=>window.removeEventListener("resize",o)),{isMobile:n}}export{r as u};
